@@ -2,7 +2,8 @@
 
 An interactive, filter-driven Excel dashboard that tracks hospital patient flow, wait times, satisfaction scores, and departmental load on a monthly basis — built to turn raw patient records into a single-page decision-making tool.
 
-![Dashboard Preview](./dashboard-preview.png)
+<img width="1580" height="575" alt="Project img" src="https://github.com/user-attachments/assets/ad82d391-59a5-4f19-9860-aae265aa67d3" />
+
 
 ---
 
@@ -81,7 +82,7 @@ The dashboard runs on a **synthetically generated dataset** of hospital patient 
 
 ## 🔗 Connect with Me
 
-- LinkedIn: [Your LinkedIn Profile Link]
-- GitHub: [Your GitHub Profile Link]
+- LinkedIn: [https://www.linkedin.com/in/tanishk-verma1024/]
+- GitHub: [(https://github.com/TanishkVerma25)]
 
 ⭐ If you found this project useful, consider giving it a star!
